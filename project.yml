@@ -1,0 +1,27 @@
+name: SogonMirror
+options:
+  bundleIdPrefix: ai.sonetiq
+  deploymentTarget:
+    macOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_IDENTITY: Apple Development
+    DEVELOPMENT_TEAM: 3X4434LYHD
+    CODE_SIGN_STYLE: Manual
+    ENABLE_HARDENED_RUNTIME: NO
+targets:
+  SogonMirror:
+    type: application
+    platform: macOS
+    sources: [Sources, Resources]
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: sogon Mirror
+        LSApplicationCategoryType: public.app-category.utilities
+        ATSApplicationFontsPath: .
+        NSCameraUsageDescription: Shows the screen of a connected iPhone.
+        NSMicrophoneUsageDescription: Plays the audio of a connected iPhone.
